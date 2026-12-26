@@ -190,7 +190,7 @@ Change this password before any real use.
 
 ## Tech stack
 
-PHP (`mysqli`), MySQL / MariaDB, HTML5, CSS3, JavaScript (reminders only), Font Awesome icons (CDN, internet needed for icons).
+PHP (`mysqli`), MySQL, HTML5, CSS3, JavaScript (reminders only), Font Awesome icons (CDN, internet needed for icons).
 
 ## Known limitations
 
@@ -198,10 +198,4 @@ PHP (`mysqli`), MySQL / MariaDB, HTML5, CSS3, JavaScript (reminders only), Font 
 - Reminders run only while the dashboard is open.
 - Recipe calories and costs are estimates.
 
-## Team
 
-Add member names and student IDs here.
-
-| Name | ID | Main part |
-|---|---|---|
-| | | |
